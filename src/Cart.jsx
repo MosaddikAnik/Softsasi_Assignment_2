@@ -11,7 +11,7 @@ const Cart = () => {
           </p>
         </div>
 
-        <button className="btn rounded-2xl bg-base-100 border border-gray-300 hover:bg-gray-100">
+        <button className="btn rounded-2xl bg-base-100 border border-gray-300 ">
           Clear Cart
         </button>
       </div>
@@ -52,7 +52,7 @@ const Cart = () => {
               −
             </button>
 
-            <button className="btn join-item border-0">
+            <button className=" join-item border-0">
               1
             </button>
 
@@ -102,7 +102,7 @@ const Cart = () => {
               −
             </button>
 
-            <button className="btn join-item border-0">
+            <button className="join-item border-0">
               1
             </button>
 
@@ -152,7 +152,7 @@ const Cart = () => {
               −
             </button>
 
-            <button className="btn join-item border-0">
+            <button className="join-item border-0">
               1
             </button>
 
